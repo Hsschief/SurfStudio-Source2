@@ -1,0 +1,264 @@
+{
+  "seconds_per_section": 13.346,
+  "records": 6,
+  "linear": {
+    "1": {
+      "maps": 43,
+      "measured": 32,
+      "usable": 32,
+      "checkpoints": 3,
+      "angles": [
+        51,
+        52,
+        45
+      ],
+      "materials": [
+        "concrete",
+        "metal",
+        "glass"
+      ]
+    },
+    "2": {
+      "maps": 106,
+      "measured": 81,
+      "usable": 81,
+      "checkpoints": 4,
+      "angles": [
+        51,
+        45,
+        49
+      ],
+      "materials": [
+        "metal",
+        "concrete",
+        "tile"
+      ]
+    },
+    "3": {
+      "maps": 106,
+      "measured": 76,
+      "usable": 74,
+      "checkpoints": 4,
+      "angles": [
+        45,
+        51,
+        47
+      ],
+      "materials": [
+        "metal",
+        "concrete",
+        "tile"
+      ]
+    },
+    "4": {
+      "maps": 88,
+      "measured": 63,
+      "usable": 63,
+      "checkpoints": 4,
+      "angles": [
+        48,
+        49,
+        47
+      ],
+      "materials": [
+        "metal",
+        "concrete",
+        "tile"
+      ]
+    },
+    "5": {
+      "maps": 42,
+      "measured": 35,
+      "usable": 35,
+      "checkpoints": 4,
+      "angles": [
+        45,
+        51,
+        49
+      ],
+      "materials": [
+        "metal",
+        "concrete",
+        "stone"
+      ]
+    },
+    "6": {
+      "maps": 17,
+      "measured": 13,
+      "usable": 12,
+      "checkpoints": 5,
+      "angles": [
+        49,
+        48,
+        45
+      ],
+      "materials": [
+        "metal",
+        "concrete",
+        "glass"
+      ]
+    },
+    "7": {
+      "maps": 18,
+      "measured": 13,
+      "usable": 12,
+      "checkpoints": 6,
+      "angles": [
+        45,
+        49,
+        46
+      ],
+      "materials": [
+        "metal",
+        "concrete",
+        "brick"
+      ]
+    },
+    "8": {
+      "maps": 5,
+      "measured": 3,
+      "usable": 3,
+      "checkpoints": 5,
+      "angles": [
+        49,
+        50,
+        51
+      ],
+      "materials": [
+        "concrete",
+        "brick",
+        "stone"
+      ]
+    }
+  },
+  "staged": {
+    "1": {
+      "maps": 37,
+      "measured": 25,
+      "usable": 25,
+      "checkpoints": 6,
+      "angles": [
+        47,
+        51,
+        46
+      ],
+      "materials": [
+        "glass",
+        "concrete",
+        "tile"
+      ]
+    },
+    "2": {
+      "maps": 71,
+      "measured": 65,
+      "usable": 64,
+      "checkpoints": 5,
+      "angles": [
+        45,
+        51,
+        49
+      ],
+      "materials": [
+        "concrete",
+        "metal",
+        "glass"
+      ]
+    },
+    "3": {
+      "maps": 159,
+      "measured": 120,
+      "usable": 120,
+      "checkpoints": 5,
+      "angles": [
+        51,
+        49,
+        45
+      ],
+      "materials": [
+        "metal",
+        "concrete",
+        "glass"
+      ]
+    },
+    "4": {
+      "maps": 135,
+      "measured": 99,
+      "usable": 99,
+      "checkpoints": 5,
+      "angles": [
+        45,
+        49,
+        51
+      ],
+      "materials": [
+        "concrete",
+        "metal",
+        "tile"
+      ]
+    },
+    "5": {
+      "maps": 70,
+      "measured": 63,
+      "usable": 62,
+      "checkpoints": 5,
+      "angles": [
+        51,
+        45,
+        49
+      ],
+      "materials": [
+        "concrete",
+        "metal",
+        "tile"
+      ]
+    },
+    "6": {
+      "maps": 42,
+      "measured": 27,
+      "usable": 27,
+      "checkpoints": 5,
+      "angles": [
+        45,
+        46,
+        47
+      ],
+      "materials": [
+        "metal",
+        "concrete",
+        "tile"
+      ]
+    },
+    "7": {
+      "maps": 15,
+      "measured": 10,
+      "usable": 9,
+      "checkpoints": 5,
+      "angles": [
+        45,
+        47,
+        51
+      ],
+      "materials": [
+        "concrete",
+        "metal",
+        "marble"
+      ]
+    },
+    "8": {
+      "maps": 6,
+      "measured": 2,
+      "usable": 2,
+      "checkpoints": 4,
+      "angles": [
+        49,
+        45,
+        60
+      ],
+      "materials": [
+        "metal",
+        "stone",
+        "sand"
+      ]
+    }
+  }
+}

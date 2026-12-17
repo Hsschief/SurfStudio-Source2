@@ -1,0 +1,346 @@
+[
+  {
+    "rank": 1,
+    "name": "surf_phantasia",
+    "tier": 3,
+    "linear": true,
+    "votes": 86,
+    "rating": 4.6249,
+    "counts": {
+      "reverse": 21,
+      "dive": 3,
+      "carve": 3
+    },
+    "transitions": {
+      "reverse": {
+        "dive": 3,
+        "carve": 2,
+        "reverse": 12
+      },
+      "dive": {
+        "reverse": 2
+      },
+      "carve": {
+        "reverse": 2
+      }
+    },
+    "medianTurn": 157.3,
+    "medianDrop": 451,
+    "medianSpeedChange": 0.179
+  },
+  {
+    "rank": 2,
+    "name": "surf_goliath",
+    "tier": 7,
+    "linear": false,
+    "votes": 27,
+    "rating": 4.6209,
+    "counts": {
+      "reverse": 49,
+      "dive": 7,
+      "carve": 62,
+      "carry": 12
+    },
+    "transitions": {
+      "reverse": {
+        "dive": 3,
+        "carve": 25,
+        "carry": 6,
+        "reverse": 14
+      },
+      "dive": {
+        "reverse": 2,
+        "carve": 3,
+        "dive": 2
+      },
+      "carve": {
+        "carve": 30,
+        "reverse": 26,
+        "carry": 5,
+        "dive": 1
+      },
+      "carry": {
+        "carve": 4,
+        "reverse": 3,
+        "carry": 1,
+        "dive": 1
+      }
+    },
+    "medianTurn": 85.5,
+    "medianDrop": 379,
+    "medianSpeedChange": 0.064
+  },
+  {
+    "rank": 3,
+    "name": "surf_atonement",
+    "tier": 6,
+    "linear": true,
+    "votes": 33,
+    "rating": 4.5755,
+    "counts": {
+      "reverse": 35,
+      "carve": 38,
+      "dive": 1,
+      "carry": 1
+    },
+    "transitions": {
+      "reverse": {
+        "carve": 18,
+        "reverse": 13
+      },
+      "carve": {
+        "reverse": 14,
+        "carve": 16,
+        "dive": 1,
+        "carry": 1
+      },
+      "dive": {
+        "reverse": 1
+      },
+      "carry": {
+        "reverse": 1
+      }
+    },
+    "medianTurn": 138.7,
+    "medianDrop": 400,
+    "medianSpeedChange": 0.138
+  },
+  {
+    "rank": 4,
+    "name": "surf_bugs",
+    "tier": 6,
+    "linear": false,
+    "votes": 62,
+    "rating": 4.5055,
+    "counts": {
+      "reverse": 16,
+      "carve": 1,
+      "carry": 1
+    },
+    "transitions": {
+      "reverse": {
+        "reverse": 11,
+        "carve": 1,
+        "carry": 1
+      },
+      "carve": {
+        "reverse": 1
+      }
+    },
+    "medianTurn": 400.2,
+    "medianDrop": 767,
+    "medianSpeedChange": 0.376
+  },
+  {
+    "rank": 5,
+    "name": "surf_cannonball",
+    "tier": 4,
+    "linear": true,
+    "votes": 83,
+    "rating": 4.4758,
+    "counts": {
+      "reverse": 12,
+      "dive": 4,
+      "carve": 27,
+      "carry": 3
+    },
+    "transitions": {
+      "reverse": {
+        "dive": 1,
+        "carve": 7,
+        "reverse": 2
+      },
+      "dive": {
+        "reverse": 1,
+        "dive": 1,
+        "carve": 1
+      },
+      "carve": {
+        "carve": 14,
+        "reverse": 8,
+        "dive": 2,
+        "carry": 2
+      },
+      "carry": {
+        "carve": 1,
+        "carry": 1
+      }
+    },
+    "medianTurn": 79.0,
+    "medianDrop": 348,
+    "medianSpeedChange": 0.045
+  },
+  {
+    "rank": 6,
+    "name": "surf_surreal",
+    "tier": 1,
+    "linear": false,
+    "votes": 115,
+    "rating": 4.4489,
+    "counts": {
+      "reverse": 9,
+      "dive": 8,
+      "carry": 9,
+      "carve": 5
+    },
+    "transitions": {
+      "reverse": {
+        "dive": 1,
+        "carry": 4,
+        "reverse": 3
+      },
+      "dive": {
+        "reverse": 2,
+        "carry": 2,
+        "dive": 2
+      },
+      "carry": {
+        "dive": 2,
+        "carry": 2,
+        "carve": 2
+      },
+      "carve": {
+        "carve": 2,
+        "reverse": 2,
+        "dive": 1
+      }
+    },
+    "medianTurn": 44.2,
+    "medianDrop": 735,
+    "medianSpeedChange": 0.088
+  },
+  {
+    "rank": 7,
+    "name": "surf_ruse",
+    "tier": 7,
+    "linear": false,
+    "votes": 26,
+    "rating": 4.4474,
+    "counts": {
+      "reverse": 43,
+      "carve": 3,
+      "dive": 1
+    },
+    "transitions": {
+      "reverse": {
+        "reverse": 36,
+        "carve": 2,
+        "dive": 1
+      },
+      "carve": {
+        "reverse": 2
+      }
+    },
+    "medianTurn": 223.0,
+    "medianDrop": 832,
+    "medianSpeedChange": 0.275
+  },
+  {
+    "rank": 8,
+    "name": "surf_lt_omnific",
+    "tier": 6,
+    "linear": false,
+    "votes": 32,
+    "rating": 4.4289,
+    "counts": {
+      "reverse": 96,
+      "carry": 17,
+      "carve": 71,
+      "dive": 3
+    },
+    "transitions": {
+      "reverse": {
+        "reverse": 37,
+        "carry": 10,
+        "carve": 38,
+        "dive": 1
+      },
+      "carry": {
+        "carve": 8,
+        "reverse": 6
+      },
+      "carve": {
+        "carve": 19,
+        "reverse": 37,
+        "carry": 6,
+        "dive": 2
+      },
+      "dive": {
+        "reverse": 2,
+        "carry": 1
+      }
+    },
+    "medianTurn": 152.5,
+    "medianDrop": 385,
+    "medianSpeedChange": 0.118
+  },
+  {
+    "rank": 9,
+    "name": "surf_radiant",
+    "tier": 4,
+    "linear": true,
+    "votes": 39,
+    "rating": 4.4288,
+    "counts": {
+      "reverse": 5,
+      "dive": 6,
+      "carry": 9,
+      "carve": 16
+    },
+    "transitions": {
+      "reverse": {
+        "dive": 1,
+        "carve": 2,
+        "reverse": 1,
+        "carry": 1
+      },
+      "dive": {
+        "carry": 3,
+        "carve": 3
+      },
+      "carry": {
+        "reverse": 2,
+        "carve": 3,
+        "carry": 2
+      },
+      "carve": {
+        "carry": 3,
+        "carve": 6,
+        "dive": 4
+      }
+    },
+    "medianTurn": 61.7,
+    "medianDrop": 323,
+    "medianSpeedChange": 0.064
+  },
+  {
+    "rank": 10,
+    "name": "surf_sleeper",
+    "tier": 4,
+    "linear": true,
+    "votes": 57,
+    "rating": 4.4172,
+    "counts": {
+      "reverse": 7,
+      "carve": 10,
+      "carry": 2
+    },
+    "transitions": {
+      "reverse": {
+        "reverse": 3,
+        "carve": 4
+      },
+      "carve": {
+        "carve": 3,
+        "carry": 2,
+        "reverse": 2
+      },
+      "carry": {
+        "carve": 1
+      }
+    },
+    "medianTurn": 157.0,
+    "medianDrop": 554,
+    "medianSpeedChange": 0.193
+  }
+]
